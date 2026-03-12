@@ -1,0 +1,370 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HIMS - Hospital Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+emailjs.init("YOUR_PUBLIC_KEY");
+})();
+</script>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="https://img.icons8.com/color/48/hospital-3.png">
+<span>HIMS</span>
+</div>
+
+<div class="menu" id="menu">
+<a href="#">Home</a>
+<a href="#features">Features</a>
+<a href="#doctors">Doctors</a>
+<a href="#pricing">Pricing</a>
+<a href="#location">Location</a>
+</div>
+
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+
+<button class="btn" onclick="openDemo()">Get Demo</button>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero reveal">
+
+<div class="hero-grid">
+
+<div>
+
+<h1>Next Generation Hospital Management System</h1>
+
+<p>
+Manage patients, doctors, appointments and billing using our powerful cloud based HIMS platform.
+</p>
+
+<button class="btn" onclick="openDemo()">Start Free Demo</button>
+
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ROI CALCULATOR -->
+
+<section class="roi-section reveal">
+
+<h2 class="section-title">Hospital ROI Calculator</h2>
+
+<p class="roi-desc">
+Estimate how much efficiency and revenue HIMS can generate for your hospital
+</p>
+
+<div class="roi-container">
+
+<div class="roi-inputs">
+
+<label>Patients Per Day</label>
+<input type="number" id="patients" placeholder="Enter number">
+
+<label>Staff Count</label>
+<input type="number" id="staff" placeholder="Enter number">
+
+<button onclick="calculateROI()" class="roi-btn">Calculate ROI</button>
+
+</div>
+
+<div class="roi-result">
+
+<h3>Estimated Monthly Revenue</h3>
+
+<div class="result-box">
+
+<h2 id="revenue">₹0</h2>
+
+<p>Estimated monthly improvement using HIMS</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TRUST -->
+
+<section class="trust reveal">
+
+<h2 class="section-title">Why Hospitals Choose HIMS</h2>
+
+<div class="trust-grid">
+
+<div class="trust-card">
+<img src="https://img.icons8.com/fluency/60/security-checked.png">
+<h3>Secure Data</h3>
+<p>Advanced cloud security keeps hospital data safe.</p>
+</div>
+
+<div class="trust-card">
+<img src="https://img.icons8.com/fluency/60/combo-chart.png">
+<h3>Smart Analytics</h3>
+<p>Powerful reports and dashboards.</p>
+</div>
+
+<div class="trust-card">
+<img src="https://img.icons8.com/fluency/60/clock.png">
+<h3>24/7 Access</h3>
+<p>Doctors and staff can access system anytime.</p>
+</div>
+
+<div class="trust-card">
+<img src="https://img.icons8.com/fluency/60/hospital.png">
+<h3>Easy Management</h3>
+<p>Manage patients and billing easily.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="features reveal" id="features">
+
+<h2 class="section-title">Powerful Features</h2>
+
+<p class="section-subtitle">
+Everything you need to manage your hospital efficiently
+</p>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+<div class="feature-icon">
+<img src="https://img.icons8.com/color/48/calendar.png">
+</div>
+<h3>Appointment Scheduling</h3>
+<p>Easy appointment booking and scheduling.</p>
+</div>
+
+<div class="feature-card">
+<div class="feature-icon">
+<img src="https://img.icons8.com/color/48/bill.png">
+</div>
+<h3>Billing System</h3>
+<p>Automatic billing and invoice generation.</p>
+</div>
+
+<div class="feature-card">
+<div class="feature-icon">
+<img src="https://img.icons8.com/color/48/doctor-male.png">
+</div>
+<h3>Doctor Management</h3>
+<p>Manage doctor profiles and schedules.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- DOCTORS -->
+
+<section class="doctors reveal" id="doctors">
+
+<h2 class="section-title">Our Specialist Doctors</h2>
+
+<div class="doctor-grid">
+
+<div class="doctor-card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h3>Dr. Raj Sharma</h3>
+<p>Cardiologist</p>
+</div>
+
+<div class="doctor-card">
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+<h3>Dr. Neha Patel</h3>
+<p>Neurologist</p>
+</div>
+
+<div class="doctor-card">
+<img src="https://randomuser.me/api/portraits/men/22.jpg">
+<h3>Dr. Aman Verma</h3>
+<p>Orthopedic</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PRICING -->
+
+<section class="pricing-section reveal" id="pricing">
+
+<h2 class="section-title">Our Pricing Plans</h2>
+
+<div class="pricing-wrapper">
+
+<div class="pricing-card">
+<h3>Basic</h3>
+<h2 class="price">₹999 <span>/month</span></h2>
+<ul>
+<li>Patient Management</li>
+<li>Appointment Booking</li>
+<li>Email Support</li>
+</ul>
+<button class="pricing-btn">Choose Plan</button>
+</div>
+
+<div class="pricing-card highlight">
+<div class="badge">Recommended</div>
+<h3>Standard</h3>
+<h2 class="price">₹2499 <span>/month</span></h2>
+<ul>
+<li>Doctor Management</li>
+<li>Billing System</li>
+<li>Priority Support</li>
+</ul>
+<button class="pricing-btn">Choose Plan</button>
+</div>
+
+<div class="pricing-card">
+<h3>Enterprise</h3>
+<h2 class="price">₹4999 <span>/month</span></h2>
+<ul>
+<li>All Features</li>
+<li>Advanced Analytics</li>
+<li>24/7 Support</li>
+</ul>
+<button class="pricing-btn">Contact Sales</button>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- LOCATION -->
+
+<section class="location reveal" id="location">
+
+<h2 class="section-title">Our Location</h2>
+
+<iframe src="https://www.google.com/maps?q=Nashik%20Maharashtra&output=embed"
+width="100%" height="400"></iframe>
+
+</section>
+
+
+<footer>
+<p>© 2026 HIMS. All Rights Reserved</p>
+</footer>
+
+
+<!-- APPOINTMENT BUTTON -->
+
+<button class="appointment-btn" onclick="openForm()">Book Appointment</button>
+
+
+<!-- APPOINTMENT POPUP -->
+
+<div class="appointment-popup" id="appointmentPopup">
+
+<div class="popup-content">
+
+<h3>Book Appointment</h3>
+
+<form id="appointmentForm">
+
+<input type="text" id="name" placeholder="Patient Name" required>
+
+<input type="text" id="mobile" placeholder="Phone Number" required>
+
+<input type="date" id="date" required>
+
+<button type="submit" class="btn">Submit</button>
+
+<span class="close" onclick="closeForm()">✖</span>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- CHATBOT -->
+
+<div class="chatbot">
+
+<div class="chat-header" onclick="toggleChat()">💬 Chat Support</div>
+
+<div class="chat-body" id="chatBody">
+
+<div id="chatMessages">
+<p>👋 Hello! How can we help you?</p>
+</div>
+
+<input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChat(event)">
+
+</div>
+
+</div>
+
+
+<!-- DEMO POPUP -->
+
+<div class="demo-popup" id="demoPopup">
+
+<div class="popup-content">
+
+<h3>Request Free Demo</h3>
+
+<input type="text" id="demoName" placeholder="Your Name">
+
+<input type="text" id="demoPhone" placeholder="Mobile Number">
+
+<input type="email" id="demoEmail" placeholder="Email Address">
+
+<button class="btn" onclick="submitDemo()">Submit</button>
+
+<span class="close" onclick="closeDemo()">✖</span>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
