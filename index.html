@@ -204,6 +204,99 @@ Manage patients, doctors, appointments and billing using our powerful cloud base
 
 </section>
 
+<!-- SMART DASHBOARD PREVIEW -->
+
+<section class="smart-dashboard">
+
+    <h2 class="dashboard-title">Hospital System Insights</h2>
+    <p class="dashboard-sub">Real-time activity from our HIMS platform</p>
+    
+    <div class="smart-grid">
+    
+    <div class="smart-card patients">
+    <div class="icon">🧑‍🤝‍🧑</div>
+    <div>
+    <h3 id="patients">0</h3>
+    <p>Patients Today</p>
+    </div>
+    </div>
+    
+    <div class="smart-card doctors">
+    <div class="icon">🧑‍⚕️</div>
+    <div>
+    <h3 id="doctors">0</h3>
+    <p>Doctors On Duty</p>
+    </div>
+    </div>
+    
+    <div class="smart-card appointments">
+    <div class="icon">📅</div>
+    <div>
+    <h3 id="appointments">0</h3>
+    <p>Appointments</p>
+    </div>
+    </div>
+    
+    <div class="smart-card revenue">
+    <div class="icon">💰</div>
+    <div>
+    <h3 id="revenue">0</h3>
+    <p>Today's Revenue</p>
+    </div>
+    </div>
+    
+    </div>
+    
+    </section>
+    <!-- integrations -->
+    <section class="integrations">
+
+        <h2 class="section-title">Smart Integrations</h2>
+        
+        <div class="integration-grid">
+        
+        <div class="integration-box">
+        
+        <h3>💳 Payment Gateway</h3>
+        
+        <p>Pay hospital bills securely online.</p>
+        
+        <button class="btn" onclick="startPayment()">Pay Now</button>
+        
+        </div>
+        
+        <div class="integration-box">
+        
+        <h3>📩 SMS Notification</h3>
+        
+        <p>Send appointment reminder SMS.</p>
+        
+        <button class="btn" onclick="sendSMS()">Send SMS</button>
+        
+        </div>
+        <div class="integration-box">
+
+            <h3>📧 Email Alerts</h3>
+            
+            <p>Send patient report via email.</p>
+            
+            <button class="btn" onclick="sendEmail()">Send Email</button>
+            
+            </div>
+        
+            <div class="integration-box">
+
+                <h3>🧪 Lab Machines Integration</h3>
+                
+                <p>Upload lab reports automatically.</p>
+                
+                <input type="file" id="labFile" class="btn" onchange="uploadReport(this)">
+                
+                </div>
+        
+        </div>
+        
+        </section>
 
 <!-- PRICING -->
 

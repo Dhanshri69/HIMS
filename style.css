@@ -137,6 +137,7 @@ body{
     transition:transform 0.4s;
     }
     
+    
     /* HOVER EFFECT */
     
     .hero img:hover{
@@ -254,6 +255,8 @@ color:#f97316;
         text-align:center;
         }
         }
+
+        
     
     /* ROI */
     
@@ -699,6 +702,195 @@ color:#f97316;
     .dashboard-img{
     width:80%;
     border-radius:12px;
+    }
+    
+    /* SMART DASHBOARD */
+
+.smart-dashboard{
+    padding:90px 10%;
+    background:linear-gradient(120deg,#f0f9ff,#eef2ff);
+    text-align:center;
+    }
+    
+    .dashboard-title{
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:10px;
+    }
+    
+    .dashboard-sub{
+    color:#666;
+    margin-bottom:50px;
+    }
+    
+    .smart-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    }
+    
+    /* CARD */
+    
+    .smart-card{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    background:white;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 12px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+    }
+    
+    .smart-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 35px rgba(0,0,0,0.15);
+    }
+    
+    /* ICON */
+    
+    .icon{
+    font-size:28px;
+    padding:12px;
+    border-radius:10px;
+    }
+    
+    /* COLOR VARIANTS */
+    
+    .patients .icon{
+    background:#dbeafe;
+    }
+    
+    .doctors .icon{
+    background:#dcfce7;
+    }
+    
+    .appointments .icon{
+    background:#fef3c7;
+    }
+    
+    .revenue .icon{
+    background:#fee2e2;
+    }
+    
+    .smart-card h3{
+    font-size:28px;
+    color:#111;
+    }
+    
+    .smart-card p{
+    color:#666;
+    }
+    
+    /* MOBILE */
+    
+    @media(max-width:768px){
+    
+    .smart-grid{
+    grid-template-columns:1fr 1fr;
+    }
+    
+    }
+    /* INTEGRATIONS */
+
+.integrations{
+
+    padding:80px 8%;
+    background:#f9fafb;
+    text-align:center;
+    
+    }
+    
+    .integration-grid{
+    
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+    margin-top:40px;
+    
+    }
+    
+    .integration-box{
+    
+    background:white;
+    padding:30px 20px;
+    border-radius:12px;
+    
+    box-shadow:0 10px 25px rgba(0,0,0,0.06);
+    
+    transition:all 0.3s ease;
+    
+    }
+    
+    .integration-box:hover{
+    
+    transform:translateY(-6px);
+    
+    box-shadow:0 18px 35px rgba(0,0,0,0.12);
+    
+    }
+    
+    .integration-box h3{
+    
+    margin-bottom:10px;
+    font-size:18px;
+    
+    }
+    
+    .integration-box p{
+    
+    font-size:14px;
+    color:#555;
+    margin-bottom:15px;
+    
+    }
+    
+    .integration-box input{
+    
+    margin-top:10px;
+    
+    }
+    /* Lab integration input as button style */
+
+/* Lab integration input as small button */
+
+.integration-box input[type="file"]{
+    display:inline-block;
+    width:auto;            /* Button size content ke hisaab se */
+    padding:6px 14px;      /* Chhota padding */
+    font-size:13px;        /* Thoda chhota font */
+    border-radius:6px;
+    border:2px solid #f97316;
+    background:transparent;
+    color:#f97316;
+    cursor:pointer;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:all 0.35s ease;
+  }
+  
+  .integration-box input[type="file"]:hover{
+    background:linear-gradient(135deg,#f97316,#fb923c);
+    color:white;
+    transform:translateY(-2px) scale(1.02);
+    box-shadow:0 8px 16px rgba(249,115,22,0.4);
+  }
+    
+    /* MOBILE */
+    
+    @media(max-width:768px){
+    
+    .integrations{
+    
+    padding:60px 5%;
+    
+    }
+    
+    .integration-box{
+    
+    padding:25px 18px;
+    
+    }
+    
     }
     
     /* PRICING */

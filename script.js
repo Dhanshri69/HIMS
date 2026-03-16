@@ -143,3 +143,67 @@ function reveal(){
     }
     
     window.addEventListener("scroll",reveal)
+    function animateCounter(id,end){
+
+        let obj=document.getElementById(id)
+        let start=0
+        
+        let timer=setInterval(()=>{
+        
+        start+=1
+        obj.innerText=start
+        
+        if(start>=end){
+        clearInterval(timer)
+        }
+        
+        },20)
+        
+        }
+        
+        animateCounter("patients",120)
+       
+        animateCounter("appointments",48)
+        animateCounter("revenue",250)
+        function startPayment(){
+
+            window.open("https://razorpay.com","_blank")
+            
+            }
+            
+            function sendSMS(){
+            
+            window.location.href="sms:+919999999999?body=Your hospital appointment reminder"
+            
+            }
+            
+            function sendEmail(){
+                // Open Gmail compose in new tab
+                const gmailUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=patient@email.com&su=Medical Report&body=Your report is ready";
+                
+                window.open(gmailUrl, "_blank");
+            
+                // Show simple alert
+                setTimeout(() => {
+                    alert("Sent Mail Successfully");
+                }, 500);
+            }
+            
+            function uploadReport(input){
+
+                if(input.files.length === 0){
+                  alert("No file selected!");
+                  return;
+                }
+              
+                // Simulate file sent
+                setTimeout(() => {
+                  alert("File Sent Successfully ✅");
+              
+                  // Clear the input so user can upload again
+                  input.value = "";
+              
+                }, 200); // 200ms delay for UX
+              }
+
+        
